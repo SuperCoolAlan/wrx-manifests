@@ -9,7 +9,7 @@
 **Source of truth:** [`parts.csv`](parts.csv) — edit that, then regenerate.
 **Confidence:** ✅ confirmed · ⚠️ recorded but unverified · ❓ needs confirmation
 
-**203 parts** — 150 installed · 23 to-buy · 15 in-stock · 3 undecided · 3 fabricate · 3 verify-existing · 2 not-fitted · 1 deferred · 1 planned · 1 sell · 1 spare
+**204 parts** — 150 installed · 23 to-buy · 15 in-stock · 3 undecided · 3 fabricate · 3 verify-existing · 2 not-fitted · 1 deferred · 1 planned · 1 sell · 1 spare · 1 ordered
 
 ---
 
@@ -148,6 +148,7 @@
 | ✅ | DCCD Spiider PnP kit | iWire w/ STi cluster |  | THE HARNESS KIT connecting the DCCDPro - a separate part from the controller. Source of the 'Spiider' name |
 | ✅ | DCCD cluster jumper | iWire |  | Feeds the factory cluster DCCD display |
 | ✅ | DCCD controller | DCCDPro with cluster output | OEM DCCD control electronics | **FSM: CS Control Systems describes factory control logic - superseded. Mechanical centre diff content still applies** · THE CONTROLLER. RETAINS THE FACTORY DCCD KNOB AND CLUSTER DISPLAY - 'with cluster output' plus the cluster jumper drive the factory readout. Adds automatic G-sensor modes on top. Functional test at commissioning |
+| ✅ | Dash cam (front + rear) | VIOFO A229 Plus 2CH |  | *[ordered]* 2K+2K STARVIS 2. Supercap per review sites - confirm on unit. Hardwire (HK4?) + high-endurance microSD + switched/constant feed TBD - log circuit in wiring.csv. Update firmware on arrival |
 | ✅ | ECU | Link Engine Management WRXLink WRX104X (224-4000) | OEM ECU 22611AJ242 | **FSM: ALL OEM ECU / OBD-II / immobilizer sections VOID** · Per invoice AS-0003 (2026-05-29). Installed INTO THE FACTORY ECU ENCLOSURE. Bench-activated with base map loaded READY TO RUN |
 | ✅ | Engine harness | Subaru 2005 STi | 04 GG body harness | **FSM: WI diagrams do not describe this car** · Merged by iWire |
 | ✅ | Flex fuel QD adapters | Russell / Earl's 3/8in QD to -6AN x2 | n/a new | *[to-buy]*  |
